@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Add Student</h1>
+        <form method="post" action="process.php">
+            <label for="name">Student Name</label>
+            <input type="text" id="name" name="name" maxlength="100" required>
+
+            <label for="course">Course</label>
+            <input type="text" id="course" name="course" maxlength="50" required>
+
+            <button type="submit">Save Record</button>
+        </form>
+        <p><a href="view.php">View all students</a></p>
+    </div>
+</body>
+</html>
